@@ -1,0 +1,46 @@
+[
+  {
+    "id": "g001",
+    "title": "Reunion Memories",
+    "subtitle": "Photos from the annual alumni get-together.",
+    "cover": "assets/images/gallery/gallery_01.png",
+    "images": [
+      "assets/images/gallery/gallery_01.png",
+      "assets/images/gallery/gallery_04.png",
+      "assets/images/gallery/gallery_06.png"
+    ]
+  },
+  {
+    "id": "g002",
+    "title": "Mentoring Moments",
+    "subtitle": "Guidance sessions and career conversations.",
+    "cover": "assets/images/gallery/gallery_02.png",
+    "images": [
+      "assets/images/gallery/gallery_02.png",
+      "assets/images/gallery/gallery_05.png",
+      "assets/images/gallery/gallery_03.png"
+    ]
+  },
+  {
+    "id": "g003",
+    "title": "Service Drive",
+    "subtitle": "Community work led by alumni volunteers.",
+    "cover": "assets/images/gallery/gallery_03.png",
+    "images": [
+      "assets/images/gallery/gallery_03.png",
+      "assets/images/gallery/gallery_06.png",
+      "assets/images/gallery/gallery_04.png"
+    ]
+  },
+  {
+    "id": "g004",
+    "title": "Workshop Highlights",
+    "subtitle": "Skill-building and professional development.",
+    "cover": "assets/images/gallery/gallery_05.png",
+    "images": [
+      "assets/images/gallery/gallery_05.png",
+      "assets/images/gallery/gallery_01.png",
+      "assets/images/gallery/gallery_02.png"
+    ]
+  }
+]

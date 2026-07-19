@@ -1,0 +1,130 @@
+[
+  {
+    "id": "m001",
+    "name": "Dr. L. Bimol Singh",
+    "batch": 1995,
+    "occupation": "Doctor",
+    "city": "Imphal East",
+    "email": "bimol.singh@example.com",
+    "phone": "+91 98761 10001",
+    "about": "Community physician focused on preventive care, outreach camps and mentoring young alumni in public service.",
+    "skills": ["Community Health", "Mentoring", "Public Speaking"],
+    "photo": "assets/images/profiles/profile_01.png",
+    "socialLinks": {
+      "Facebook": "facebook.com/bimol.singh",
+      "LinkedIn": "linkedin.com/in/bimol-singh"
+    }
+  },
+  {
+    "id": "m002",
+    "name": "Ms. Thoibi Devi",
+    "batch": 1998,
+    "occupation": "Teacher",
+    "city": "Thoubal",
+    "email": "thoibi.devi@example.com",
+    "phone": "+91 98761 10002",
+    "about": "Secondary school educator supporting scholarship guidance and career counselling for alumni families.",
+    "skills": ["Education", "Counselling", "Curriculum Planning"],
+    "photo": "assets/images/profiles/profile_02.png",
+    "socialLinks": {
+      "Facebook": "facebook.com/thoibi.devi",
+      "Instagram": "instagram.com/thoibi.devi"
+    }
+  },
+  {
+    "id": "m003",
+    "name": "Mr. Rishikesh Singh",
+    "batch": 2001,
+    "occupation": "Engineer",
+    "city": "Imphal West",
+    "email": "rishikesh.singh@example.com",
+    "phone": "+91 98761 10003",
+    "about": "Civil engineer working on public infrastructure projects and helping alumni coordinate technical volunteers.",
+    "skills": ["Infrastructure", "Project Planning", "Site Supervision"],
+    "photo": "assets/images/profiles/profile_03.png",
+    "socialLinks": {
+      "LinkedIn": "linkedin.com/in/rishikesh-singh",
+      "X": "x.com/rishikesh_s"
+    }
+  },
+  {
+    "id": "m004",
+    "name": "Adv. N. Hemjit Singh",
+    "batch": 2005,
+    "occupation": "Lawyer",
+    "city": "Bishnupur",
+    "email": "hemjit.singh@example.com",
+    "phone": "+91 98761 10004",
+    "about": "Practising advocate with strong interest in community legal awareness and nonprofit governance.",
+    "skills": ["Legal Advisory", "Governance", "Conflict Resolution"],
+    "photo": "assets/images/profiles/profile_04.png",
+    "socialLinks": {
+      "Facebook": "facebook.com/hemjit.singh",
+      "LinkedIn": "linkedin.com/in/hemjit-singh"
+    }
+  },
+  {
+    "id": "m005",
+    "name": "Mrs. Anju Chanu",
+    "batch": 2010,
+    "occupation": "Business Owner",
+    "city": "Ukhrul",
+    "email": "anju.chanu@example.com",
+    "phone": "+91 98761 10005",
+    "about": "Runs a small retail business and supports local entrepreneurship meetups for women alumni.",
+    "skills": ["Retail Management", "Entrepreneurship", "Community Building"],
+    "photo": "assets/images/profiles/profile_05.png",
+    "socialLinks": {
+      "Facebook": "facebook.com/anju.chanu",
+      "WhatsApp": "+91 98761 10005"
+    }
+  },
+  {
+    "id": "m006",
+    "name": "Prof. K. Ibungo Singh",
+    "batch": 1995,
+    "occupation": "Professor",
+    "city": "Senapati",
+    "email": "ibungo.singh@example.com",
+    "phone": "+91 98761 10006",
+    "about": "University professor guiding alumni research talks, mentorship programs and student support drives.",
+    "skills": ["Research", "Mentoring", "Academic Planning"],
+    "photo": "assets/images/profiles/profile_06.png",
+    "socialLinks": {
+      "LinkedIn": "linkedin.com/in/ibungo-singh",
+      "Facebook": "facebook.com/ibungo.singh"
+    }
+  },
+  {
+    "id": "m007",
+    "name": "Mr. Bijoy Meitei",
+    "batch": 2001,
+    "occupation": "Government Officer",
+    "city": "Churachandpur",
+    "email": "bijoy.meitei@example.com",
+    "phone": "+91 98761 10007",
+    "about": "Works in district administration and coordinates civic participation for alumni-led service activities.",
+    "skills": ["Administration", "Public Service", "Coordination"],
+    "photo": "assets/images/profiles/profile_07.png",
+    "socialLinks": {
+      "Facebook": "facebook.com/bijoy.meitei",
+      "LinkedIn": "linkedin.com/in/bijoy-meitei"
+    }
+  },
+  {
+    "id": "m008",
+    "name": "Ms. Sushila Devi",
+    "batch": 1998,
+    "occupation": "Entrepreneur",
+    "city": "Imphal East",
+    "email": "sushila.devi@example.com",
+    "phone": "+91 98761 10008",
+    "about": "Founder of a local service business and active supporter of alumni networking and fundraising events.",
+    "skills": ["Business Strategy", "Fundraising", "Networking"],
+    "photo": "assets/images/profiles/profile_08.png",
+    "socialLinks": {
+      "Instagram": "instagram.com/sushila.devi",
+      "LinkedIn": "linkedin.com/in/sushila-devi"
+    }
+  }
+]

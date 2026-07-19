@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e001",
+    "title": "Annual Alumni Reunion 2026",
+    "description": "A warm gathering for alumni from all batches with short talks, networking and dinner.",
+    "date": "2026-08-15T10:00:00",
+    "location": "Imphal, Manipur",
+    "banner": "assets/images/banners/event_01.png",
+    "isUpcoming": true
+  },
+  {
+    "id": "e002",
+    "title": "Mentoring Circle",
+    "description": "Career guidance session with senior alumni for students and young graduates.",
+    "date": "2026-09-05T14:00:00",
+    "location": "Thoubal, Manipur",
+    "banner": "assets/images/banners/event_02.png",
+    "isUpcoming": true
+  },
+  {
+    "id": "e003",
+    "title": "Community Service Drive",
+    "description": "Alumni volunteers joined hands for a community clean-up and health awareness effort.",
+    "date": "2026-05-18T09:30:00",
+    "location": "Bishnupur, Manipur",
+    "banner": "assets/images/banners/event_03.png",
+    "isUpcoming": false
+  },
+  {
+    "id": "e004",
+    "title": "Annual General Meet",
+    "description": "Reviewed the association work plan, member support activities and future priorities.",
+    "date": "2026-03-12T11:00:00",
+    "location": "Imphal West, Manipur",
+    "banner": "assets/images/banners/event_01.png",
+    "isUpcoming": false
+  }
+]

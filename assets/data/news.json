@@ -1,0 +1,30 @@
+[
+  {
+    "id": "n001",
+    "title": "Association Announces Scholarship Support",
+    "date": "2026-07-16T09:00:00",
+    "description": "The alumni association approved scholarship assistance for selected students from Manipur colleges.",
+    "image": "assets/images/news/news_01.png"
+  },
+  {
+    "id": "n002",
+    "title": "Alumni Career Talk Scheduled",
+    "date": "2026-07-14T17:30:00",
+    "description": "Experienced members will share practical career lessons for young graduates and job seekers.",
+    "image": "assets/images/news/news_02.png"
+  },
+  {
+    "id": "n003",
+    "title": "Free Health Camp Planned in Imphal",
+    "date": "2026-07-10T10:15:00",
+    "description": "Alumni doctors and volunteers are preparing a free health camp for families and senior members.",
+    "image": "assets/images/news/news_03.png"
+  },
+  {
+    "id": "n004",
+    "title": "Members Contribute to Community Drive",
+    "date": "2026-07-05T08:45:00",
+    "description": "Members from several batches supported a local community service initiative across Manipur.",
+    "image": "assets/images/news/news_01.png"
+  }
+]

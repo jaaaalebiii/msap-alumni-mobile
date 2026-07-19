@@ -1,0 +1,146 @@
+[
+  {
+    "id": "c001",
+    "memberName": "Dr. L. Bimol Singh",
+    "memberPhoto": "assets/images/profiles/profile_01.png",
+    "isOnline": true,
+    "lastMessage": "Please share the final reunion note with the committee.",
+    "timestamp": "2026-07-17T08:20:00",
+    "unreadCount": 2,
+    "messages": [
+      {
+        "id": "m101",
+        "senderName": "Dr. L. Bimol Singh",
+        "text": "Good morning. The reunion draft looks good.",
+        "isMe": false,
+        "timestamp": "2026-07-17T08:05:00",
+        "type": "text"
+      },
+      {
+        "id": "m102",
+        "senderName": "You",
+        "text": "Thanks, I will circulate the final note today.",
+        "isMe": true,
+        "timestamp": "2026-07-17T08:10:00",
+        "type": "text"
+      },
+      {
+        "id": "m103",
+        "senderName": "Dr. L. Bimol Singh",
+        "text": "Please share the final reunion note with the committee.",
+        "isMe": false,
+        "timestamp": "2026-07-17T08:20:00",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "id": "c002",
+    "memberName": "Ms. Thoibi Devi",
+    "memberPhoto": "assets/images/profiles/profile_02.png",
+    "isOnline": false,
+    "lastMessage": "I have updated the scholarship list.",
+    "timestamp": "2026-07-16T19:15:00",
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m201",
+        "senderName": "Ms. Thoibi Devi",
+        "text": "I have updated the scholarship list.",
+        "isMe": false,
+        "timestamp": "2026-07-16T19:15:00",
+        "type": "text"
+      },
+      {
+        "id": "m202",
+        "senderName": "You",
+        "text": "Perfect. Thank you for the quick support.",
+        "isMe": true,
+        "timestamp": "2026-07-16T19:20:00",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "id": "c003",
+    "memberName": "Mr. Rishikesh Singh",
+    "memberPhoto": "assets/images/profiles/profile_03.png",
+    "isOnline": true,
+    "lastMessage": "Shared the event banner for review.",
+    "timestamp": "2026-07-16T13:40:00",
+    "unreadCount": 1,
+    "messages": [
+      {
+        "id": "m301",
+        "senderName": "Mr. Rishikesh Singh",
+        "text": "Here is the event banner for review.",
+        "isMe": false,
+        "timestamp": "2026-07-16T13:35:00",
+        "type": "image",
+        "image": "assets/images/banners/event_02.png"
+      },
+      {
+        "id": "m302",
+        "senderName": "You",
+        "text": "Looks neat and readable.",
+        "isMe": true,
+        "timestamp": "2026-07-16T13:40:00",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "id": "c004",
+    "memberName": "Mrs. Anju Chanu",
+    "memberPhoto": "assets/images/profiles/profile_05.png",
+    "isOnline": false,
+    "lastMessage": "We can sponsor refreshments for the event.",
+    "timestamp": "2026-07-15T21:10:00",
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "m401",
+        "senderName": "Mrs. Anju Chanu",
+        "text": "We can sponsor refreshments for the event.",
+        "isMe": false,
+        "timestamp": "2026-07-15T21:10:00",
+        "type": "text"
+      },
+      {
+        "id": "m402",
+        "senderName": "You",
+        "text": "Thank you, that will help a lot.",
+        "isMe": true,
+        "timestamp": "2026-07-15T21:12:00",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "id": "c005",
+    "memberName": "Prof. K. Ibungo Singh",
+    "memberPhoto": "assets/images/profiles/profile_06.png",
+    "isOnline": true,
+    "lastMessage": "Let's finalize the mentoring agenda tomorrow.",
+    "timestamp": "2026-07-14T18:45:00",
+    "unreadCount": 3,
+    "messages": [
+      {
+        "id": "m501",
+        "senderName": "Prof. K. Ibungo Singh",
+        "text": "Let's finalize the mentoring agenda tomorrow.",
+        "isMe": false,
+        "timestamp": "2026-07-14T18:45:00",
+        "type": "text"
+      },
+      {
+        "id": "m502",
+        "senderName": "You",
+        "text": "Certainly. I will prepare the draft tonight.",
+        "isMe": true,
+        "timestamp": "2026-07-14T18:50:00",
+        "type": "text"
+      }
+    ]
+  }
+]

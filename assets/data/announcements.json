@@ -1,0 +1,23 @@
+[
+  {
+    "id": "a001",
+    "title": "Member Directory Update",
+    "message": "Please review and update your profile details when the edit feature is enabled.",
+    "date": "2026-07-15T08:30:00",
+    "icon": "campaign"
+  },
+  {
+    "id": "a002",
+    "title": "Upcoming Reunion Preparation",
+    "message": "Batch coordinators will receive venue and schedule details soon.",
+    "date": "2026-07-12T11:00:00",
+    "icon": "event"
+  },
+  {
+    "id": "a003",
+    "title": "Volunteer Registration",
+    "message": "Members interested in volunteering can register at the next association meet.",
+    "date": "2026-07-08T16:20:00",
+    "icon": "volunteer_activism"
+  }
+]
